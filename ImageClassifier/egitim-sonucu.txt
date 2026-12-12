@@ -1,0 +1,2 @@
+Eğitim: 360 | Test: 80 | CPU
+Test doğruluğu: 100.0 %

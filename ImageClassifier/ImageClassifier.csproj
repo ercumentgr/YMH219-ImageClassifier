@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -12,4 +12,7 @@
     <PackageReference Include="Microsoft.ML" Version="4.0.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="model.zip" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>
